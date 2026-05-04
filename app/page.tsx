@@ -3,7 +3,7 @@ export default function Home() {
     <main className="flex min-h-screen flex-col items-center justify-center bg-gradient-to-br from-orange-500 via-red-500 to-purple-600 p-8 text-white">
       <div className="max-w-2xl text-center">
         <h1 className="mb-6 text-6xl font-black tracking-tight drop-shadow-lg">
-          Hallo Jordy! 🚀
+          Hallo Jordy — LFG! 🚀🔥
         </h1>
         <p className="mb-8 text-2xl font-medium opacity-95">
           Je draait nu een echte Next.js-app op je eigen pc.
